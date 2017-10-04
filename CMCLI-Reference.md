@@ -7,7 +7,7 @@ Example:
 
 Can be:        `name "test name" guid "1223sdfg5gd34fsdg5674"</br>`
 
-Or can be:     g`uid "1223sdfg5gd34fsdg5674" name "test name"</br>`
+Or can be:     `guid "1223sdfg5gd34fsdg5674" name "test name"</br>`
 
 Result will be the same
 
