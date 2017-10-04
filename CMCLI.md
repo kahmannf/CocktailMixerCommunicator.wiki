@@ -1,0 +1,2 @@
+CMCLI (CocktailMixer-Command-Line-Integration) is a .exe .NET file which can be used to send serial data throug a serial port. The port can be configured. It allows to make changes to the CMState file and can be used to create new Beverages, Recipies or configure the SupplySlots.</br>
+Check out the refrence.
