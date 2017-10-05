@@ -15,6 +15,7 @@ Result will be the same
 |-|-|-|
 |`cmstate beverage add `**`name :name: amounttime :amounttime: [alcvol :alcvol:]`**``|creates a new recipe|`cmcli cmstate beverage add name "Havana" amounttime 1 alcvol 40`|
 |`cmstate beverage delete `**`guid :beverage_guid:`**``|Deletes a beverage (`remove` can be used as alis for `delete`)|`cmcli beverage delete guid _guid_for_cola_`|
+|`cmstate create`|Initializes a new cmstae file. Overrides existing file if one exsist|`cmcli cmstate create`|
 |`cmstate print`| Print the full cmstate to the console|`cmcli print`|
 |<a href="https://github.com/kahmannf/CocktailMixerCommunicator/wiki/Command:-cmstate-print-%5Barguments%5D">`cmstate print [argument(s)]`</a>| prints the specified objects to the console|`cmcli cmstate print recipes`|
 |`cmstate recipe add `**`name :name: b0 :guid: :amount: [b1 :guid: :amount:] [b2....] [bn :guid: :amount:]`**``|creates a new recipe|`cmcli cmstate recipe add "Havana Cola" b0 _guid_for_havana_ 40 b1 _guid_for_cola 120`|
